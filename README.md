@@ -1,3 +1,4 @@
+website:https://customer-churn-prediction-i8k8.onrender.com
 # Customer Churn Prediction System
 
 An end-to-end beginner-to-intermediate Data Science portfolio project. It explores customer churn, stores data in SQLite, trains Logistic Regression and Random Forest models, compares their metrics, and serves predictions through a Streamlit dashboard where you can **upload a CSV of customers and download their churn predictions**.
