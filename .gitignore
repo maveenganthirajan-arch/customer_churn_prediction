@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+venv/
+*.py[cod]
+.DS_Store
+.streamlit/
+models/*.joblib
+models/metrics.json
+models/feature_columns.json
+data/*.db
